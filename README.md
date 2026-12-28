@@ -11,5 +11,5 @@ Tools and Technologies
 * IDE: Eclipse
 * Version Control: Git and GitHub Desktop
 
-Daily Progress
+Daily Progress:
 Continuously updated with new programs covering Core Java, OOPs concepts and full stack modules
