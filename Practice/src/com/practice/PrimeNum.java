@@ -1,9 +1,13 @@
 package com.practice;
 
+import java.util.Scanner;
+
 public class PrimeNum {
 
 	public static void main(String[] args) {
-		int num=3;
+	Scanner sc = new Scanner(System.in);
+	System.out.println("Enter a number to find out it is prime number or not: ");
+		int num=sc.nextInt();
 		boolean isPrime=true;
 		
 		for(int i=2; i<num; i++)
